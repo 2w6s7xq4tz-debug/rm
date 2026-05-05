@@ -1,0 +1,13 @@
+{
+  "catalog": [],
+  "stats": {},
+  "users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "password": "admin",
+      "role": "super",
+      "createdAt": 1714930000000
+    }
+  ]
+}
